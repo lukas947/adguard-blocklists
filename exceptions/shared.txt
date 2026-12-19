@@ -1,0 +1,12 @@
+! Title: Shared DNS filter exceptions
+@@||analytics.nianticlabs.com^$important
+@@||firebaselogging-pa.googleapis.com^$important
+@@||fonts.gstatic.com^
+@@||js.hsforms.net^
+@@||login.tyra-appen.se^$important
+@@||mandrillapp.com^
+@@||pingback.giphy.com^
+@@||search.namequery.com^$important
+@@||storage.googleapis.com^
+@@||tagging-service.tv4.se^$important
+@@||www.googletagservices.com^
