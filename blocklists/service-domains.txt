@@ -1,0 +1,5 @@
+! Title: Service domain blocks
+||dynamiteintegration-pa.googleapis.com^$important
+||epdg.epc.mnc001.mcc240.pub.3gppnetwork.org^$important
+||graphql.contentful.com^$important
+||v3.sg.media-imdb.com^$important
